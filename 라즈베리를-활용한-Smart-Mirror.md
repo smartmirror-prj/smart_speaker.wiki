@@ -6,7 +6,7 @@ Welcome to the smartmirror wiki!
 ### 1월2주차 
 #### API자료 조사 (구글 캘린더, 날씨, 교통)
 * 구글 캘린더 sample 실행함.
-* STT sample 보조로 참석
+* STT sample 실행관련 협업 참석
 ### 1월3주차 
 #### API자료 조사및 메인 어플리케이션 구조 스터디
 ### 1월4주차 
