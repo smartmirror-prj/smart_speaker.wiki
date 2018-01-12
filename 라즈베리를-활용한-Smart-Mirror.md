@@ -7,6 +7,9 @@ Welcome to the smartmirror wiki!
 #### API자료 조사 (구글 캘린더, 날씨, 교통)
 * 구글 캘린더 sample 실행함.
 * STT sample 실행관련 협업 참석
+  * 참고링크 
+    * 맥에서 구현된것을 참고하여 진행중 
+      * [Google Cloud Speech API 사용후기](http://www.makewith.co/page/project/1088/story/2749/)
 ### 1월3주차 
 #### API자료 조사및 메인 어플리케이션 구조 스터디
 ### 1월4주차 
